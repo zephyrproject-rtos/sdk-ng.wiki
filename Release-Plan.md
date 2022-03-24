@@ -19,6 +19,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 ### Zephyr SDK 0.14.1
 
 * Upgrade QEMU from 6.0.0 to 6.2.0
+* Support I2C device emulation on ARM targets using QEMU
 * Provide a separate QEMU for ARC architecture (`arc-qemu`)
 * Add ESP32 Xtensa toolchain
 
