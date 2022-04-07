@@ -46,12 +46,17 @@ Each release may consist of one or more of the following phases:
     * The tag name must be the release version number prefixed with `v` (e.g. `v0.14.0`, `v0.14.0-beta1`, `v0.14.0-rc1`).
     * The release tag must be an annotated tag that is PGP-signed by the Zephyr SDK maintainer.
 
-1. [Create and publish a GitHub release](https://github.com/zephyrproject-rtos/sdk-ng/releases/new)
+1. [Create and publish a GitHub release](https://github.com/zephyrproject-rtos/sdk-ng/releases/new).
 
     * Choose the tag pushed in the previous step.
     * Release title should be in the `Zephyr SDK x.y.z` format (e.g. `Zephyr SDK 0.14.0`, `Zephyr SDK 0.14.0-beta1`).
     * Release description should include the release notes as well as an organised table of the download links to the release artifacts (refer to the previous release description).
     * Once the release is published through the GitHub web interface, the GitHub Actions CI will automatically build the Zephyr SDK for all supported host operating systems and upload the artifacts to the release.
+
+1. Update [[Zephyr SDK Version Compatibility Matrix]] document.
+
+    * The matrix must list all currently supported Zephyr releases.
+    * The matrix must list at least the last three releases of the Zephyr SDK.
 
 ## Quality Testing and Validation
 
