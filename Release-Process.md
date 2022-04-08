@@ -39,7 +39,7 @@ Each release may consist of one or more of the following phases:
 1. Create a release tag and push to the Zephyr SDK repository.
 
     ```
-    git tag -s -m "Zephyr SDK 0.14.0" v0.14.0-rc1
+    git tag -s -m "Zephyr SDK 0.14.0-rc1" v0.14.0-rc1
     git push git@github.com:zephyrproject-rtos/sdk-ng.git v0.14.0-rc1
     ```
 
