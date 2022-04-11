@@ -14,3 +14,5 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 ### Zephyr SDK 0.15.0
 
 * Multi-platform host tools support
+    * QEMU
+    * OpenOCD
