@@ -6,12 +6,16 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 | Release | Release date | State |
 |:-:|:-:|:-:|
-| Zephyr SDK 0.15.0 | 18 May 2022 | - |
-| Zephyr SDK 0.14.1 | 8 April 2022 | rc2 tagged |
+| Zephyr SDK 0.16.0 | TBD | - |
+| Zephyr SDK 0.15.0 | 25 May 2022 | - |
 
 ## Plans
 
 ### Zephyr SDK 0.15.0
+
+* GNU toolchain upgrade ([#409](https://github.com/zephyrproject-rtos/sdk-ng/issues/409))
+
+### Zephyr SDK 0.16.0
 
 * Multi-platform host tools support
     * QEMU
