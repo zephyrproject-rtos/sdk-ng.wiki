@@ -14,6 +14,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 ### Zephyr SDK 0.15.0
 
 * GNU toolchain upgrade ([#409](https://github.com/zephyrproject-rtos/sdk-ng/issues/409))
+* QEMU 7.0
 
 ### Zephyr SDK 0.16.0
 
