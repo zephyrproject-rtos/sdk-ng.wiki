@@ -32,4 +32,23 @@ The recommended strategy for performing an integration test is as follows:
 
 ## Footprint Validation
 
-To be documented
+The purpose of the footprint validation step is to ensure that the changes introduced in a Zephyr SDK release does not result in an unintentional increase in the footprint of the binaries produced by the included toolchains and libraries.
+
+The footprint validation step shall validate the following footprint changes:
+
+* GCC Code Generation Footprint Change
+
+    * to detect any footprint increase due to the changes introduced in the GCC C/C++ code generator
+    * shall validate one or more widely used optimisation levels.
+    * shall validate all supported architectures.
+
+* Newlib Footprint Change
+
+    * to detect any footprint increase due to the changes introduced in the Newlib codebase as well as the GCC C code generator used for compiling the Newlib.
+    * shall validate both the "full" and the "nano" variants of the Newlib.
+    * should validate one or more widely used architectures.
+
+* libstdc++ Footprint Change
+
+    * to detect any footprint increase due to the changes introduced in the libstdc++ codebase as well as the GCC C/C++ code generator used for compiling the libstdc++ library.
+    * should validate one or more widely used architectures.
