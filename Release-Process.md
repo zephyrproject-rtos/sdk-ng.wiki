@@ -22,6 +22,8 @@ Each release may consist of one or more of the following phases:
 
 ## Release Procedure
 
+1. Update [CMake package Kconfig version](https://github.com/zephyrproject-rtos/sdk-ng/blob/main/cmake/zephyr/Kconfig).
+
 1. Update [`release-notes.md`](https://github.com/zephyrproject-rtos/sdk-ng/blob/main/release-notes.md).
 
     * Add a new section for the release (e.g. `Zephyr SDK 0.14.0`).
