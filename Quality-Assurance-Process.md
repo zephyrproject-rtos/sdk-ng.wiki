@@ -21,6 +21,7 @@ An integration test shall:
 * run all Zephyr tests and samples on the emulate-able platforms.
 * begin when the first Release Candidate (RC) is published.
 * be performed using the latest Zephyr development branch (main) and, if applicable, using all compatible previous Zephyr release tags.
+* perform coverage test (to ensure that `gcov` integration is functional).
 
 The recommended strategy for performing an integration test is as follows:
 
