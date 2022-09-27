@@ -20,6 +20,10 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 0.16.0
 
+* Picolibc in toolchain
+
+### Zephyr SDK 0.17.0
+
 * Multi-platform host tools support
     * QEMU
     * OpenOCD
