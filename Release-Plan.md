@@ -20,7 +20,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 0.16.0
 
-* Picolibc in toolchain
+* [Picolibc in toolchain](https://github.com/zephyrproject-rtos/sdk-ng/pull/287)
 
 ### Zephyr SDK 0.17.0
 
