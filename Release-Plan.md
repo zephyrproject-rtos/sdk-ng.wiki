@@ -13,6 +13,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 0.16.0
 
+* Distribution bundle format change from `tar.gz` to `tar.xz` on Linux/macOS and from `zip` to `7z` on Windows
 * [Picolibc in toolchain](https://github.com/zephyrproject-rtos/sdk-ng/pull/287)
 
 ### Zephyr SDK 0.17.0
