@@ -7,11 +7,11 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 | Release | Release date | State |
 |:-:|:-:|:-:|
 | Zephyr SDK 0.16.6 | 1 May 2024 | RC1 |
-| Zephyr SDK 0.17.0 | TBD | Planning |
+| Zephyr SDK 0.18.0 | TBD | Planning |
 
 ## Plans
 
-### Zephyr SDK 0.17.0
+### Zephyr SDK 0.18.0
 
 * Multi-platform host tools support
     * QEMU
