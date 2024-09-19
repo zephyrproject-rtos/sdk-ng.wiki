@@ -23,7 +23,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 0.18.0
 
-* Binutils 2.42
+* Binutils 2.43
 * GCC 14.2
 * QEMU 9.1
 * DTC 1.7.1
