@@ -49,6 +49,11 @@ The footprint validation step shall validate the following footprint changes:
     * shall validate both the "full" and the "nano" variants of the Newlib.
     * should validate one or more widely used architectures.
 
+* Picolibc Footprint Change
+
+    * to detect any footprint increase due to the changes introduced in the Picolibc codebase as well as the GCC C code generator used for compiling the Picolibc.
+    * should validate one or more widely used architectures.
+
 * libstdc++ Footprint Change
 
     * to detect any footprint increase due to the changes introduced in the libstdc++ codebase as well as the GCC C/C++ code generator used for compiling the libstdc++ library.
