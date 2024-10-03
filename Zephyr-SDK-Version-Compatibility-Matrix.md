@@ -5,9 +5,10 @@ https://docs.google.com/spreadsheets/d/1wzGJLRuR6urTgnDFUqKk7pEB8O6vWu6Sxziw_KRO
 
 ## Compatibility Levels
 
-### 0.16
+### 0.16 (LTS)
 
-* Guaranteed to be compatible with Zephyr v3.7 (LTS)
+* Long Term Support (LTS) release for Zephyr LTS3 (v3.7)
+* Guaranteed to be compatible with Zephyr v3.7 (LTS3)
 
 ## Notes
 
