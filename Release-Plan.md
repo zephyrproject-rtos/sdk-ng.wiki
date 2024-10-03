@@ -19,9 +19,13 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 0.17.0
 
-* Clang/LLVM support
+* Picolibc 1.8.8
 
 ### Zephyr SDK 0.18.0
+
+* Clang/LLVM support
+
+### Zephyr SDK 0.19.0
 
 * Binutils 2.43
 * GCC 14.2
