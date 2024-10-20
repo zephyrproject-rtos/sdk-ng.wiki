@@ -6,21 +6,10 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 | Release | Release date | State |
 |:-:|:-:|:-:|
-| Zephyr SDK 0.18.0 | TBD | Planning |
+| Zephyr SDK 0.18.0 | 2024-11? | Planning |
 | Zephyr SDK 0.19.0 | TBD | Planning |
 
 ## Plans
-
-### Zephyr SDK 0.16.9
-
-* For Zephyr v3.7 LTS
-* gdb-py linked to Python 3.10
-* Minimum required glibc version update to 2.28
-
-### Zephyr SDK 0.17.0
-
-* For Zephyr v4.0
-* Picolibc 1.8.8
 
 ### Zephyr SDK 0.18.0
 
