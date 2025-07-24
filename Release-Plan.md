@@ -15,7 +15,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 * Minor bug fixes
 
-### Zephyr SDK 1.0.0
+### Zephyr SDK 1.0.0 (previously called 0.18.0)
 
 * Clang/LLVM support
 * Multi-platform host tools support for macOS and Windows
