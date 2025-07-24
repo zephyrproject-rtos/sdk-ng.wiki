@@ -6,7 +6,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 | Release | Release date | State |
 |:-:|:-:|:-:|
-| Zephyr SDK 0.17.3 | 2025-07-30 | Development |
+| Zephyr SDK 0.17.3 | 2025-08-01 | Development |
 | Zephyr SDK 1.0.0 | 2025-09 | Development |
 
 ## Plans
@@ -17,8 +17,8 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 ### Zephyr SDK 1.0.0
 
-* Addition of Clang/LLVM support
-* Addition of multi-platform host tools support for macOS and Windows
+* Clang/LLVM support
+* Multi-platform host tools support for macOS and Windows
     * QEMU
     * OpenOCD
 * Removal of pre-built newlib/newlib-nano; picolibc is now the only pre-built libc included in the SDK
