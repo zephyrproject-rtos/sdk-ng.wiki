@@ -5,6 +5,10 @@ https://docs.google.com/spreadsheets/d/1wzGJLRuR6urTgnDFUqKk7pEB8O6vWu6Sxziw_KRO
 
 ## Compatibility Levels
 
+### 0.17
+
+* SDK 0.17.x releases ties to Zephyr 4.2.x releases.
+
 ### 0.16 (LTS)
 
 * Long Term Support (LTS) release for Zephyr LTS3 (v3.7)
