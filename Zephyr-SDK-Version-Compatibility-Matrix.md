@@ -5,9 +5,17 @@ https://docs.google.com/spreadsheets/d/1wzGJLRuR6urTgnDFUqKk7pEB8O6vWu6Sxziw_KRO
 
 ## Compatibility Levels
 
+Each Zephyr SDK "minor" version is associated with and guaranteed to be compatible with a Zephyr "minor" version.
+
+For example, SDK 0.17.x is associated with and guaranteed to be compatible with Zephyr 4.2.x. 
+
+### 1.0
+
+* SDK 1.0.x releases are intended to be compatible with the current Zephyr `main` and will be compatible with the upcoming Zephyr 4.3.x releases.
+
 ### 0.17
 
-* SDK 0.17.x releases ties to Zephyr 4.2.x releases.
+* SDK 0.17.x releases are guaranteed to be compatible with Zephyr 4.2.x releases.
 
 ### 0.16 (LTS)
 
