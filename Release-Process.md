@@ -60,10 +60,14 @@ Each release may consist of one or more of the following phases:
     * Release description should include the release notes as well as an organised table of the download links to the release artifacts (refer to the previous release description).
     * Once the release is published through the GitHub web interface, the GitHub Actions CI will automatically build the Zephyr SDK for all supported host operating systems and upload the artifacts to the release.
 
-1. Update [[Zephyr SDK Version Compatibility Matrix]] document.
+1. Update [[Zephyr Version Compatibility]] document.
 
-    * The matrix must list all currently supported Zephyr releases.
-    * The matrix must list at least the last three releases of the Zephyr SDK.
+    1. Update the "Zephyr-SDK Version Compatibility Matrix":
+
+        * The matrix must list all currently supported Zephyr releases.
+        * The matrix must list at least the last three releases of the Zephyr SDK.
+
+    1. Update the "Compatibility Levels" section for a new minor SDK release.
 
 ## Quality Testing and Validation
 
