@@ -1,6 +1,6 @@
 **[Wiki Home](Home)**
 
-- [[Zephyr SDK Version Compatibility Matrix]]
+- [[Zephyr Version Compatibility]]
 - [[Release Plan]]
 - [[Release Process]]
 - [[Quality Assurance Process]]
