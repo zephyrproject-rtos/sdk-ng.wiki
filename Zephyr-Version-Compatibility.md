@@ -1,4 +1,4 @@
-## Link to Google Sheet
+## Zephyr-SDK Version Compatibility Matrix
 
 Please refer to the following Google Sheet for the Zephyr-SDK Version Compatibility Matrix:<br />
 https://docs.google.com/spreadsheets/d/1wzGJLRuR6urTgnDFUqKk7pEB8O6vWu6Sxziw_KROxMA
