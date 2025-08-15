@@ -6,14 +6,10 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 | Release | Release date | State |
 |:-:|:-:|:-:|
-| Zephyr SDK 0.17.4 | 2025-08-08 | Development |
-| Zephyr SDK 1.0.0 | 2025-09 | Development |
+| Zephyr SDK 1.0.0-beta1 | 2025-08-27 | Development |
+| Zephyr SDK 1.0.0 | 2025-10 | Development |
 
 ## Plans
-
-### Zephyr SDK 0.17.4
-
-* Synchronise picolibc version with Zephyr 4.2.
 
 ### Zephyr SDK 1.0.0 (previously called 0.18.0)
 
