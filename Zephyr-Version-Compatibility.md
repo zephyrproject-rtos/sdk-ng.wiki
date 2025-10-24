@@ -10,7 +10,7 @@ For example, SDK 0.17.x is associated with and guaranteed to be compatible with 
 
 ### 0.18
 
-* SDK 0.17.x releases are guaranteed to be compatible with Zephyr 4.3.x releases.
+* SDK 0.18.x releases are guaranteed to be compatible with Zephyr 4.3.x releases.
 
 ### 0.17
 
