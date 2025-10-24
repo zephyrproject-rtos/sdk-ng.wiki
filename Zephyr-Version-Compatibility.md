@@ -6,7 +6,11 @@ For example, SDK 0.17.x is associated with and guaranteed to be compatible with 
 
 ### 1.0
 
-* SDK 1.0.x releases are intended to be compatible with the current Zephyr `main` and will be compatible with the upcoming Zephyr 4.3.x releases.
+* SDK 1.0.x releases are intended to be compatible with the current Zephyr `main` and will be compatible with the upcoming Zephyr 4.4.x releases.
+
+### 0.18
+
+* SDK 0.17.x releases are guaranteed to be compatible with Zephyr 4.3.x releases.
 
 ### 0.17
 
