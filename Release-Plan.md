@@ -6,8 +6,10 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 | Release | Release date | State |
 |:-:|:-:|:-:|
-| Zephyr SDK 1.0.0-rc1 | Early 2026-02 | Development |
+| Zephyr SDK 1.0.0-rc1 | Early 2026-02 | Pending Release<sup>[1]</sup> |
 | Zephyr SDK 1.0.0 | 2026-03? | Development |
+
+<sup>[1]</sup> Blocked due to macOS CI issues, work is currently in progress to resolve them.
 
 ## Plans
 
