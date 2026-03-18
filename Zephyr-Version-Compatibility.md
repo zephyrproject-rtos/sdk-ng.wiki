@@ -2,11 +2,15 @@
 
 Each Zephyr SDK "minor" version is associated with and guaranteed to be compatible with a Zephyr "minor" version.
 
-For example, SDK 0.17.x is associated with and guaranteed to be compatible with Zephyr 4.2.x. 
+For example, SDK 1.0.0 is associated with and guaranteed to be compatible with Zephyr 4.4.x.
+
+### 1.1
+
+* SDK 1.1.x releases are guaranteed to be compatible with the upcoming Zephyr 4.5.x releases.
 
 ### 1.0
 
-* SDK 1.0.x releases are intended to be compatible with the current Zephyr `main` and will be compatible with the upcoming Zephyr 4.4.x releases.
+* SDK 1.0.x releases are guaranteed to be compatible with the upcoming Zephyr 4.4.x releases and the current main.
 
 ### 0.17
 
