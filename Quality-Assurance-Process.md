@@ -1,6 +1,6 @@
 ## DISCLAIMER
 
-This is a preliminary document explaining what should be done before releasing a new version of Zephyr SDK.
+This is a preliminary document explaining what _should_ be done before releasing a new version of Zephyr SDK.
 
 Note that the process documented here is not formal nor is it strictly enforced; it is only intended to serve as a recommendation for the SDK release managers. There may be numerous exceptions and deviations made for each SDK release, depending on the nature of the release and the amount of changes involved.
 
