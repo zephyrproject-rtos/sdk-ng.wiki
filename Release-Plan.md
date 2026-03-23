@@ -29,4 +29,4 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 ### Zephyr SDK 1.0.2
 
 * For Zephyr 4.4
-* Minor bug fixes to the SDK 1.0.0 release
+* Additional bug fixes to the SDK 1.0.1 release
