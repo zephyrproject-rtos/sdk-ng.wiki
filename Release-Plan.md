@@ -7,7 +7,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 | Release | Release date | State |
 |:-:|:-:|:-:|
 | Zephyr SDK 1.1.0 | TBD | Planning |
-| Zephyr SDK 1.0.1 | 2026-03-24 | In Development |
+| Zephyr SDK 1.0.1 | 2026-03-24 | Released |
 | Zephyr SDK 1.0.2 | 2026-04 | Planning |
 
 ## Plans
