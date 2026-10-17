@@ -8,13 +8,13 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 |:-:|:-:|:-:|
 | Zephyr SDK 1.1.0 | TBD | Planning |
 | Zephyr SDK 1.0.1 | 2026-03-24 | Released |
-| Zephyr SDK 1.0.2 | 2026-04 | Planning |
+| Zephyr SDK 1.0.2 | TBD | Planning |
 
 ## Plans
 
 ### Zephyr SDK 1.1.0
 
-* For Zephyr 4.5
+* For Zephyr 4.6
 * Picolibc 1.8.12?
 
 ### Zephyr SDK 1.0.1
