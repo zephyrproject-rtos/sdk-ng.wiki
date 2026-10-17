@@ -6,7 +6,7 @@ For example, SDK 1.0.0 is associated with and guaranteed to be compatible with Z
 
 ### 1.1
 
-* SDK 1.1.x releases are guaranteed to be compatible with the upcoming Zephyr 4.5.x releases.
+* SDK 1.1.x releases are guaranteed to be compatible with the upcoming Zephyr 4.6.x releases.
 
 ### 1.0
 
