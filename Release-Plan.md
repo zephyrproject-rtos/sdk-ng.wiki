@@ -16,6 +16,7 @@ A new version of Zephyr SDK is released on on-demand basis; for example, when th
 
 * For Zephyr 4.6
 * Picolibc 1.8.12?
+* M68K architecture support
 
 ### Zephyr SDK 1.0.1
 
